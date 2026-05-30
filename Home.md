@@ -12,11 +12,11 @@
 
 | 文档 | 内容概要 | 体量 |
 | --- | --- | --- |
-| [指令大全 →](./Commands.md) | 40 条控制台指令的语法、参数、示例（ID 处带跳转链接） | 40 条指令 / 7 大类 |
-| [多人指令 →](./command-mp.md) | 多人模组（KrokoshaMP）新增 / 修改的指令、玩家选择符、服务器管理 | 约 50 条新增 |
-| [物品 ID 表 →](./itemid.md) | 全部物品 ID 与官方中文汉化对照，按 category 分类 | 175+ 物品 |
-| [液体 ID 表 →](./liquidid.md) | 液体 ID、`localeName` 汉化键、中文名（ID 与键名不一致处已加粗） | 73 种液体 |
-| [其他 ID 表 →](./otherid.md) | 战利品分类 / 建筑 / 状态 / 层级 / 地形 / Body 字段 / Limb 字段 / 肢体名 / 音效 | 多类混合 |
+| [指令大全 →](./command) | 40 条控制台指令的语法、参数、示例（ID 处带跳转链接） | 40 条指令 / 7 大类 |
+| [多人指令 →](./command-mp) | 多人模组（KrokoshaMP）新增 / 修改的指令、玩家选择符、服务器管理 | 约 50 条新增 |
+| [物品 ID 表 →](./itemid) | 全部物品 ID 与官方中文汉化对照，按 category 分类 | 175+ 物品 |
+| [液体 ID 表 →](./liquidid) | 液体 ID、`localeName` 汉化键、中文名（ID 与键名不一致处已加粗） | 73 种液体 |
+| [其他 ID 表 →](./otherid) | 战利品分类 / 建筑 / 状态 / 层级 / 地形 / Body 字段 / Limb 字段 / 肢体名 / 音效 | 多类混合 |
 
 ---
 
@@ -26,15 +26,15 @@
 
 | 我想…… | 看这里 |
 | --- | --- |
-| 知道某条指令怎么用、参数填什么 | [Commands.md](./Commands.md) |
-| 我在联机 / 开服 / 当管理员 | [command-mp.md](./command-mp.md) |
-| 生成一件物品（`spawn`） | [itemid.md](./itemid.md) 查 ID → [Commands.md](./Commands.md) 查语法 |
-| 往容器 / 角色注入液体（`addliquid`） | [liquidid.md](./liquidid.md) |
-| 生成建筑、植物、敌人、机关 | [otherid.md](./otherid.md) 第三节（建筑 ID） |
-| 给角色加 / 治某个状态（出血、骨折、感染） | [otherid.md](./otherid.md) 第四节（状态 moodle） |
-| 直接改身体数值（血量、饥饿、体温） | [otherid.md](./otherid.md) 第六节（Body 字段） |
-| 改某个肢体的属性（皮肤 / 肌肉 / 感染） | [otherid.md](./otherid.md) 第七、八节（肢体名 + Limb 字段） |
-| 切换层级 / 查地形材质 / 播放音效 | [otherid.md](./otherid.md) 第五、九节 |
+| 知道某条指令怎么用、参数填什么 | [Command](./command) |
+| 我在联机 / 开服 / 当管理员 | [Command-mp](./command-mp) |
+| 生成一件物品（`spawn`） | [ItemID](./itemid) 查 ID → [Command](./command) 查语法 |
+| 往容器 / 角色注入液体（`addliquid`） | [LiquidID](./liquidid) |
+| 生成建筑、植物、敌人、机关 | [OtherID](./otherid) 第三节（建筑 ID） |
+| 给角色加 / 治某个状态（出血、骨折、感染） | [OtherID](./otherid) 第四节（状态 moodle） |
+| 直接改身体数值（血量、饥饿、体温） | [OtherID](./otherid) 第六节（Body 字段） |
+| 改某个肢体的属性（皮肤 / 肌肉 / 感染） | [OtherID](./otherid) 第七、八节（肢体名 + Limb 字段） |
+| 切换层级 / 查地形材质 / 播放音效 | [OtherID](./otherid) 第五、九节 |
 
 ---
 
@@ -75,6 +75,6 @@
 
 1. 标注 ⚠️ 的指令需在**游戏世界已加载（已开局）​**后才能使用，主菜单下无效
 2. **Body 字段、Limb 字段、肢体名、音效 ID 为运行时动态生成**，文档只列出从代码确认的部分，完整清单请在游戏内对应指令后按 **Tab** 获取
-3. 液体汉化**以 `localeName` 为准**（[liquidid.md](./liquidid.md) 中与 ID 不同的键名已加粗），不能直接拿液体 ID 当汉化键查
+3. 液体汉化**以 `localeName` 为准**（[liquidid](./liquidid) 中与 ID 不同的键名已加粗），不能直接拿液体 ID 当汉化键查
 4. 部分汉化在 zh-CN.json 片段中未出现，文档已标 ⚠️，建议用 `loglocale other <键名>` 游戏内复核
 5. 批量修改身体状态前建议先**存档**，异常数值可能导致角色直接死亡或状态锁死

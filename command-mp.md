@@ -1,7 +1,7 @@
 # 控制台指令列表（多人模式 / Multiplayer）
 
 > **来源**：KrokoshaCasualties 多人模组（KrokoshaCasualtiesMP）
-> 原版（单机）指令见 → [原版控制台指令列表](./command.md)
+> 原版（单机）指令见 → [原版控制台指令列表](./command)
 >
 > **操作键**：与原版一致——回车执行、Tab 补全、上 / 下方向键翻历史
 >
@@ -157,7 +157,7 @@
 
 ### `give` ⚠️[Server]
 **参数**：`<player> <item_id...>`
-- `<item_id...>`：物品资源 ID，可一次填多个（见 [物品 ID 表](./itemid.md)）
+- `<item_id...>`：物品资源 ID，可一次填多个（见 [物品 ID 表](./itemid)）
 
 **功能**：把一个或多个物品直接发放给指定玩家（自动拾取 / 装入）
 
